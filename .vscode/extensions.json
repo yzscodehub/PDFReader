@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "vue.volar",                    // Vue 3 官方扩展
+    "vue.vscode-typescript-vue-plugin", // Vue TypeScript 支持
+    "dbaeumer.vscode-eslint",       // ESLint 代码检查
+    "esbenp.prettier-vscode",       // Prettier 代码格式化
+    "ms-python.python",             // Python 支持（OCR 服务）
+    "ms-python.vscode-pylance"      // Python 智能提示
+  ]
+}
